@@ -31,6 +31,14 @@ stocksure/
 
 **API.** Plain REST + JSON. Every response looks like `{ success, message, data }`. All the endpoints are written up in [server/API_CONTRACT.md](server/API_CONTRACT.md).
 
+## Team
+
+Built by a team of three at a 3-hour hackathon. The docs refer to us by role:
+
+- **Person 1: Krisha Jogi** (backend, authentication and security). Session auth, RBAC, CSRF protection, input validation, audit logging, transaction safety, and the [security review](server/SECURITY_REVIEW.md).
+- **Person 2:** business logic (issue, return, renewal, dashboard).
+- **Person 3:** React frontend.
+
 ## Running it locally
 
 You'll need **Node.js 20+** and **MySQL 8** running on `localhost:3306`.
